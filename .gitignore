@@ -216,3 +216,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dataset
+chest_xray/
+
+# Fichiers Mac
+.DS_Store
+
+# Modèles sauvegardés
+*.pkl
+*.joblib
+
+# Données
+*.npy
+data/
+models/
+chest_xray/
+exports/
+
+# Checkpoints Jupyter
+.ipynb_checkpoints/
