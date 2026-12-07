@@ -234,5 +234,17 @@ models/
 chest_xray/
 exports/
 
+# Autres données, archives et poids générés localement
+*.npz
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.zip
+*.tar
+*.tar.gz
+
 # Checkpoints Jupyter
 .ipynb_checkpoints/
