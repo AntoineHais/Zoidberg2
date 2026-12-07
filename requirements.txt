@@ -1,0 +1,16 @@
+# Versions de l'environnement Python 3.11 utilisé pour les contrôles de publication.
+# Elles ne constituent pas une capture de l'environnement historique d'entraînement.
+numpy==1.26.4
+pandas==2.1.4
+Pillow==13.0.0
+scikit-learn==1.4.2
+matplotlib==3.7.5
+joblib==1.3.2
+notebook==7.5.5
+ipykernel==7.2.0
+scipy==1.11.4
+nbclient==0.10.4
+nbformat==5.10.4
+jupyter-client==8.8.0
+threadpoolctl==3.6.0
+matplotlib-inline==0.1.7

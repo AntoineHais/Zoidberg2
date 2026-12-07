@@ -1,0 +1,9 @@
+{
+  "python": "3.11.1",
+  "platform": "win32",
+  "direct_requirements_available_on_pypi": true,
+  "resolver_dry_run": "passed",
+  "resolved_distributions": 106,
+  "fresh_environment_installed": false,
+  "note": "No package installation or change to the user environment was performed."
+}

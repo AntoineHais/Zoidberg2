@@ -1,0 +1,30 @@
+{
+  "dataset": "OpenML mnist_784 version 1 (ID 554)",
+  "cached_arff_md5_verified": "0298d579eb1b86163de7723944c7e495",
+  "training_images": 60000,
+  "test_images": 10000,
+  "plots_backend": "Agg (non-interactive validation)",
+  "scripts": [
+    {
+      "name": "mnist.py",
+      "exit_code": 0,
+      "seconds": 8.83,
+      "stdout": "Chargement de MNIST...\nChargement terminé !\nX_train : (60000, 28, 28)\nX_test  : (10000, 28, 28)\nX_train_flat : (60000, 784)\nX_test_flat  : (10000, 784)\n\n--- Distribution des chiffres ---\nChiffre    Train      Test      \n------------------------------\n0          5923       980       \n1          6742       1135      \n2          5958       1032      \n3          6131       1010      \n4          5842       982       \n5          5421       892       \n6          5918       958       \n7          6265       1028      \n8          5851       974       \n9          5949       1009      \n",
+      "stderr": "<repo>\\bootstrap\\mnist\\mnist.py:37: UserWarning: Matplotlib is currently using agg, which is a non-GUI backend, so cannot show the figure.\n  plt.show()\n<repo>\\bootstrap\\mnist\\mnist.py:62: UserWarning: Matplotlib is currently using agg, which is a non-GUI backend, so cannot show the figure.\n  plt.show()\n"
+    },
+    {
+      "name": "knn.py",
+      "exit_code": 0,
+      "seconds": 44.89,
+      "stdout": "Chargement de MNIST...\nChargement terminé !\nX_train : (60000, 28, 28)\nX_test  : (10000, 28, 28)\nX_train_flat : (60000, 784)\nX_test_flat  : (10000, 784)\n\n--- Distribution des chiffres ---\nChiffre    Train      Test      \n------------------------------\n0          5923       980       \n1          6742       1135      \n2          5958       1032      \n3          6131       1010      \n4          5842       982       \n5          5421       892       \n6          5918       958       \n7          6265       1028      \n8          5851       974       \n9          5949       1009      \nChargement de MNIST...\nChargement terminé !\nX_train : (60000, 28, 28)\nX_test  : (10000, 28, 28)\nX_train_flat : (60000, 784)\nX_test_flat  : (10000, 784)\n\nEntraînement du modèle KNN...\nEntraînement terminé !\n\nTest du modèle...\nPrécision : 97.05%\n",
+      "stderr": "<repo>\\bootstrap\\mnist\\mnist.py:37: UserWarning: Matplotlib is currently using agg, which is a non-GUI backend, so cannot show the figure.\n  plt.show()\n<repo>\\bootstrap\\mnist\\mnist.py:62: UserWarning: Matplotlib is currently using agg, which is a non-GUI backend, so cannot show the figure.\n  plt.show()\n"
+    },
+    {
+      "name": "visualizations.py",
+      "exit_code": 0,
+      "seconds": 39.67,
+      "stdout": "Chargement de MNIST...\nChargement terminé !\nX_train : (60000, 28, 28)\nX_test  : (10000, 28, 28)\nX_train_flat : (60000, 784)\nX_test_flat  : (10000, 784)\n\n--- Distribution des chiffres ---\nChiffre    Train      Test      \n------------------------------\n0          5923       980       \n1          6742       1135      \n2          5958       1032      \n3          6131       1010      \n4          5842       982       \n5          5421       892       \n6          5918       958       \n7          6265       1028      \n8          5851       974       \n9          5949       1009      \nChargement de MNIST...\nChargement terminé !\nX_train : (60000, 28, 28)\nX_test  : (10000, 28, 28)\nX_train_flat : (60000, 784)\nX_test_flat  : (10000, 784)\nEntraînement...\nPrédictions...\n\n--- Taux d'erreur par chiffre ---\nChiffre 0 : 0.61% d'erreur\nChiffre 1 : 0.18% d'erreur\nChiffre 2 : 3.49% d'erreur\nChiffre 3 : 3.37% d'erreur\nChiffre 4 : 3.26% d'erreur\nChiffre 5 : 3.70% d'erreur\nChiffre 6 : 1.46% d'erreur\nChiffre 7 : 3.60% d'erreur\nChiffre 8 : 6.16% d'erreur\nChiffre 9 : 4.06% d'erreur\n",
+      "stderr": "<repo>\\bootstrap\\mnist\\mnist.py:37: UserWarning: Matplotlib is currently using agg, which is a non-GUI backend, so cannot show the figure.\n  plt.show()\n<repo>\\bootstrap\\mnist\\mnist.py:62: UserWarning: Matplotlib is currently using agg, which is a non-GUI backend, so cannot show the figure.\n  plt.show()\n<repo>\\bootstrap\\mnist\\visualizations.py:28: UserWarning: Matplotlib is currently using agg, which is a non-GUI backend, so cannot show the figure.\n  plt.show()\n<repo>\\bootstrap\\mnist\\visualizations.py:48: UserWarning: Matplotlib is currently using agg, which is a non-GUI backend, so cannot show the figure.\n  plt.show()\n"
+    }
+  ]
+}

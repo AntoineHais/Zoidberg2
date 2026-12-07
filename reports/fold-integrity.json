@@ -1,0 +1,108 @@
+{
+  "train_images": 5216,
+  "conservative_filename_and_pixel_groups": 2846,
+  "image_cv": [
+    {
+      "train_count": 4172,
+      "validation_count": 1044,
+      "validation_class_counts": [
+        269,
+        775
+      ],
+      "overlapping_filename_pixel_groups": 500,
+      "overlapping_exact_pixel_hashes": 8
+    },
+    {
+      "train_count": 4173,
+      "validation_count": 1043,
+      "validation_class_counts": [
+        268,
+        775
+      ],
+      "overlapping_filename_pixel_groups": 474,
+      "overlapping_exact_pixel_hashes": 8
+    },
+    {
+      "train_count": 4173,
+      "validation_count": 1043,
+      "validation_class_counts": [
+        268,
+        775
+      ],
+      "overlapping_filename_pixel_groups": 478,
+      "overlapping_exact_pixel_hashes": 9
+    },
+    {
+      "train_count": 4173,
+      "validation_count": 1043,
+      "validation_class_counts": [
+        268,
+        775
+      ],
+      "overlapping_filename_pixel_groups": 499,
+      "overlapping_exact_pixel_hashes": 7
+    },
+    {
+      "train_count": 4173,
+      "validation_count": 1043,
+      "validation_class_counts": [
+        268,
+        775
+      ],
+      "overlapping_filename_pixel_groups": 500,
+      "overlapping_exact_pixel_hashes": 8
+    }
+  ],
+  "grouped_cv": [
+    {
+      "train_count": 4218,
+      "validation_count": 998,
+      "validation_class_counts": [
+        273,
+        725
+      ],
+      "overlapping_filename_pixel_groups": 0,
+      "overlapping_exact_pixel_hashes": 0
+    },
+    {
+      "train_count": 4121,
+      "validation_count": 1095,
+      "validation_class_counts": [
+        273,
+        822
+      ],
+      "overlapping_filename_pixel_groups": 0,
+      "overlapping_exact_pixel_hashes": 0
+    },
+    {
+      "train_count": 4147,
+      "validation_count": 1069,
+      "validation_class_counts": [
+        259,
+        810
+      ],
+      "overlapping_filename_pixel_groups": 0,
+      "overlapping_exact_pixel_hashes": 0
+    },
+    {
+      "train_count": 4147,
+      "validation_count": 1069,
+      "validation_class_counts": [
+        267,
+        802
+      ],
+      "overlapping_filename_pixel_groups": 0,
+      "overlapping_exact_pixel_hashes": 0
+    },
+    {
+      "train_count": 4231,
+      "validation_count": 985,
+      "validation_class_counts": [
+        269,
+        716
+      ],
+      "overlapping_filename_pixel_groups": 0,
+      "overlapping_exact_pixel_hashes": 0
+    }
+  ]
+}
