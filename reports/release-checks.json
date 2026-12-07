@@ -1,0 +1,17 @@
+{
+  "notebooks_validated": [
+    "01_exploration.ipynb",
+    "02_models.ipynb",
+    "Zoidberg.ipynb"
+  ],
+  "code_cells_compiled": 44,
+  "python_files_compiled": 8,
+  "final_notebook_executed_code_cells": 26,
+  "unittest_passed": true,
+  "tests": 5,
+  "git_diff_check": "passed",
+  "ignored_sample_paths": 10,
+  "original_notebook_and_pdf_unchanged": true,
+  "bootstrap_source_ast_matches_originals": true,
+  "final_notebook_sha256": "a357761f96ae9ceb47e57999170520613e6d042a3f99040b238fb883ead7e06a"
+}

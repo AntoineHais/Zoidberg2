@@ -1,0 +1,38 @@
+{
+  "input": "64x64 grayscale preprocessed arrays in sorted filename order",
+  "threshold": "dHash <= 4 AND DCT pHash <= 4 (64 bits each)",
+  "cross_split_candidate_pairs": 5,
+  "candidates": [
+    {
+      "a": "train/NORMAL/NORMAL2-IM-0517-0001.jpeg",
+      "b": "test/NORMAL/NORMAL2-IM-0321-0001.jpeg",
+      "dhash_distance": 4,
+      "phash_distance": 4
+    },
+    {
+      "a": "train/NORMAL/IM-0255-0001.jpeg",
+      "b": "test/NORMAL/NORMAL2-IM-0343-0001.jpeg",
+      "dhash_distance": 4,
+      "phash_distance": 4
+    },
+    {
+      "a": "train/PNEUMONIA/person1438_bacteria_3715.jpeg",
+      "b": "test/PNEUMONIA/person42_virus_89.jpeg",
+      "dhash_distance": 3,
+      "phash_distance": 4
+    },
+    {
+      "a": "train/NORMAL/IM-0515-0001.jpeg",
+      "b": "test/PNEUMONIA/person50_virus_102.jpeg",
+      "dhash_distance": 2,
+      "phash_distance": 4
+    },
+    {
+      "a": "train/NORMAL/NORMAL2-IM-1104-0001.jpeg",
+      "b": "test/PNEUMONIA/person79_virus_148.jpeg",
+      "dhash_distance": 1,
+      "phash_distance": 4
+    }
+  ],
+  "limitation": "Heuristic screen only: no candidates does not prove absence of near-duplicates or patient overlap."
+}

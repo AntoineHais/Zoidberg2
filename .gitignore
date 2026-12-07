@@ -233,6 +233,7 @@ data/
 models/
 chest_xray/
 exports/
+/.runtime/
 
 # Autres données, archives et poids générés localement
 *.npz

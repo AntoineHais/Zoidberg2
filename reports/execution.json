@@ -1,0 +1,141 @@
+{
+  "started_at_utc": "2026-12-07T15:57:28.120731+00:00",
+  "source_sha256": "08a7f280744959bb2fd40d10b64ea8d428ff7c6d4093695feafa102456ddd72c",
+  "status": "passed",
+  "cells": [
+    {
+      "index": 2,
+      "seconds": 1.12,
+      "execution_count": 1
+    },
+    {
+      "index": 5,
+      "seconds": 0.03,
+      "execution_count": 2
+    },
+    {
+      "index": 7,
+      "seconds": 0.22,
+      "execution_count": 3
+    },
+    {
+      "index": 9,
+      "seconds": 1.22,
+      "execution_count": 4
+    },
+    {
+      "index": 11,
+      "seconds": 0.41,
+      "execution_count": 5
+    },
+    {
+      "index": 14,
+      "seconds": 0.02,
+      "execution_count": 6
+    },
+    {
+      "index": 16,
+      "seconds": 30.61,
+      "execution_count": 7
+    },
+    {
+      "index": 18,
+      "seconds": 0.27,
+      "execution_count": 8
+    },
+    {
+      "index": 20,
+      "seconds": 0.14,
+      "execution_count": 9
+    },
+    {
+      "index": 22,
+      "seconds": 0.12,
+      "execution_count": 10
+    },
+    {
+      "index": 25,
+      "seconds": 0.03,
+      "execution_count": 11
+    },
+    {
+      "index": 27,
+      "seconds": 126.14,
+      "execution_count": 12
+    },
+    {
+      "index": 29,
+      "seconds": 0.3,
+      "execution_count": 13
+    },
+    {
+      "index": 31,
+      "seconds": 200.06,
+      "execution_count": 14
+    },
+    {
+      "index": 33,
+      "seconds": 0.16,
+      "execution_count": 15
+    },
+    {
+      "index": 35,
+      "seconds": 100.27,
+      "execution_count": 16
+    },
+    {
+      "index": 37,
+      "seconds": 0.02,
+      "execution_count": 17
+    },
+    {
+      "index": 39,
+      "seconds": 877.36,
+      "execution_count": 18
+    },
+    {
+      "index": 41,
+      "seconds": 2.08,
+      "execution_count": 19
+    },
+    {
+      "index": 43,
+      "seconds": 0.27,
+      "execution_count": 20
+    },
+    {
+      "index": 45,
+      "seconds": 0.12,
+      "execution_count": 21
+    },
+    {
+      "index": 47,
+      "seconds": 0.02,
+      "execution_count": 22
+    },
+    {
+      "index": 49,
+      "seconds": 35.31,
+      "execution_count": 23
+    },
+    {
+      "index": 51,
+      "seconds": 128.22,
+      "execution_count": 24
+    },
+    {
+      "index": 53,
+      "seconds": 0.5,
+      "execution_count": 25
+    },
+    {
+      "index": 54,
+      "seconds": 3.98,
+      "execution_count": 26
+    }
+  ],
+  "threads": 2,
+  "active_cell": 54,
+  "active_source": "# Rapport num\u00e9rique reproductible ; aucune image ni mod\u00e8le dans ce JSON.",
+  "finished_at_utc": "2026-12-07T16:22:39.424028+00:00"
+}

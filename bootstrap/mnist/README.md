@@ -22,5 +22,11 @@ Après l'installation des dépendances du README principal, depuis la racine :
 
 Une connexion à OpenML est nécessaire au premier chargement. Les scripts
 utilisent 60 000 images d'entraînement et 10 000 images de test, peuvent prendre
-du temps et ouvrent des fenêtres Matplotlib. Aucun téléchargement ni entraînement
-complet MNIST n'a été effectué pour cette consolidation.
+du temps et ouvrent des fenêtres Matplotlib.
+
+Les trois scripts ont été exécutés intégralement lors de la validation de
+publication, avec un backend graphique non interactif. Le KNN à trois voisins
+obtient **97,05 % d'accuracy** sur les 10 000 images de test. Le cache OpenML
+`mnist_784`, version 1 (ID 554), a été contrôlé par son empreinte MD5 avant
+exécution ; aucun nouveau téléchargement du dataset n'a été nécessaire.
+Voir le [rapport d'exécution](../../reports/bootstrap-validation.json).

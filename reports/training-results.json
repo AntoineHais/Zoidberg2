@@ -1,0 +1,241 @@
+{
+  "executed_at_utc": "2026-12-07T16:22:35.438766+00:00",
+  "python": "3.11.1",
+  "versions": {
+    "numpy": "1.26.4",
+    "Pillow": "13.0.0",
+    "scikit-learn": "1.4.2",
+    "matplotlib": "3.7.5",
+    "joblib": "1.3.2"
+  },
+  "seed": 42,
+  "n_jobs": 2,
+  "samples": {
+    "train": 5216,
+    "val": 16,
+    "test": 624
+  },
+  "train_filename_pixel_groups": 2846,
+  "simple_test_auc": {
+    "kNN": 0.8267094017094017,
+    "SVM": 0.9284352399737015,
+    "Random Forest": 0.9366425597194828
+  },
+  "image_cv_auc": {
+    "kNN": [
+      0.9725794459767357,
+      0.9686302359171883,
+      0.9709412614347617,
+      0.9587385652383245,
+      0.9667404910929225
+    ],
+    "SVM": [
+      0.9942199304472958,
+      0.9946846413095811,
+      0.9920895522388059,
+      0.9954405392392874,
+      0.9949157438613385
+    ],
+    "Random Forest": [
+      0.9854754766758604,
+      0.991259027443428,
+      0.9804044294655754,
+      0.9902070293692825,
+      0.9858257101588829
+    ]
+  },
+  "grouped_cv_auc": {
+    "kNN": [
+      0.9682329165087784,
+      0.9696353929930572,
+      0.9662877162877163,
+      0.9681694639804981,
+      0.9616518867728603
+    ],
+    "SVM": [
+      0.9964734116458255,
+      0.9952942434694259,
+      0.9935316268649602,
+      0.9942325833356682,
+      0.9933957757886649
+    ],
+    "Random Forest": [
+      0.9876695718075028,
+      0.9910474764489363,
+      0.9823656990323657,
+      0.984087066976753,
+      0.9823471994351103
+    ]
+  },
+  "validation_and_test_auc": {
+    "kNN": {
+      "auc_val": 0.78125,
+      "auc_test": 0.8267094017094017
+    },
+    "SVM": {
+      "auc_val": 1.0,
+      "auc_test": 0.9284352399737015
+    },
+    "Random Forest": {
+      "auc_val": 0.9296875,
+      "auc_test": 0.9366425597194828
+    }
+  },
+  "optimized_test_auc": {
+    "kNN": 0.8772079772079773,
+    "SVM": 0.9150339688801227,
+    "Random Forest": 0.937941047556432
+  },
+  "optimized_params": {
+    "kNN": {
+      "algorithm": "auto",
+      "leaf_size": 30,
+      "metric": "minkowski",
+      "metric_params": null,
+      "n_jobs": 1,
+      "n_neighbors": 11,
+      "p": 2,
+      "weights": "uniform"
+    },
+    "SVM": {
+      "C": 10,
+      "break_ties": false,
+      "cache_size": 200,
+      "class_weight": "balanced",
+      "coef0": 0.0,
+      "decision_function_shape": "ovr",
+      "degree": 3,
+      "gamma": "scale",
+      "kernel": "rbf",
+      "max_iter": -1,
+      "probability": true,
+      "random_state": 42,
+      "shrinking": true,
+      "tol": 0.001,
+      "verbose": false
+    },
+    "Random Forest": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "class_weight": "balanced",
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 200,
+      "n_jobs": 1,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "pca_grouped_cv_auc": {
+    "kNN": {
+      "50": 0.9728264859925881,
+      "100": 0.9708520638543954,
+      "150": 0.9688280681868566
+    },
+    "SVM": {
+      "50": 0.9942535740093714,
+      "100": 0.9947692912249355,
+      "150": 0.9950424991654456
+    },
+    "Random Forest": {
+      "50": 0.9858751470843163,
+      "100": 0.9846392515106253,
+      "150": 0.984096137272249
+    }
+  },
+  "pca_components_95": 238,
+  "pca_components_99": 843,
+  "test_reports": {
+    "kNN": {
+      "NORMAL": {
+        "precision": 0.963855421686747,
+        "recall": 0.3418803418803419,
+        "f1-score": 0.5047318611987381,
+        "support": 234.0
+      },
+      "PNEUMONIA": {
+        "precision": 0.7153419593345656,
+        "recall": 0.9923076923076923,
+        "f1-score": 0.8313641245972073,
+        "support": 390.0
+      },
+      "accuracy": 0.7483974358974359,
+      "macro avg": {
+        "precision": 0.8395986905106563,
+        "recall": 0.6670940170940172,
+        "f1-score": 0.6680479928979728,
+        "support": 624.0
+      },
+      "weighted avg": {
+        "precision": 0.8085345077166335,
+        "recall": 0.7483974358974359,
+        "f1-score": 0.7088770258227814,
+        "support": 624.0
+      }
+    },
+    "SVM": {
+      "NORMAL": {
+        "precision": 0.9307692307692308,
+        "recall": 0.5170940170940171,
+        "f1-score": 0.6648351648351648,
+        "support": 234.0
+      },
+      "PNEUMONIA": {
+        "precision": 0.771255060728745,
+        "recall": 0.9769230769230769,
+        "f1-score": 0.8619909502262444,
+        "support": 390.0
+      },
+      "accuracy": 0.8044871794871795,
+      "macro avg": {
+        "precision": 0.8510121457489879,
+        "recall": 0.747008547008547,
+        "f1-score": 0.7634130575307045,
+        "support": 624.0
+      },
+      "weighted avg": {
+        "precision": 0.8310728744939272,
+        "recall": 0.8044871794871795,
+        "f1-score": 0.7880575307045895,
+        "support": 624.0
+      }
+    },
+    "Random Forest": {
+      "NORMAL": {
+        "precision": 0.9587628865979382,
+        "recall": 0.3974358974358974,
+        "f1-score": 0.5619335347432024,
+        "support": 234.0
+      },
+      "PNEUMONIA": {
+        "precision": 0.7324478178368121,
+        "recall": 0.9897435897435898,
+        "f1-score": 0.8418756815703381,
+        "support": 390.0
+      },
+      "accuracy": 0.7676282051282052,
+      "macro avg": {
+        "precision": 0.8456053522173752,
+        "recall": 0.6935897435897436,
+        "f1-score": 0.7019046081567702,
+        "support": 624.0
+      },
+      "weighted avg": {
+        "precision": 0.8173159686222343,
+        "recall": 0.7676282051282052,
+        "f1-score": 0.7368973765101622,
+        "support": 624.0
+      }
+    }
+  }
+}

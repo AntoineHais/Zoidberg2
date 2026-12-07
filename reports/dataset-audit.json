@@ -1,0 +1,121 @@
+{
+  "counts": {
+    "train/NORMAL": 1341,
+    "train/PNEUMONIA": 3875,
+    "val/NORMAL": 8,
+    "val/PNEUMONIA": 8,
+    "test/NORMAL": 234,
+    "test/PNEUMONIA": 390
+  },
+  "total_images": 5856,
+  "bytes": 1236482806,
+  "corrupt_or_missing": [],
+  "ignored_files": [
+    "train/NORMAL/.DS_Store",
+    "train/PNEUMONIA/.DS_Store",
+    "val/NORMAL/.DS_Store",
+    "val/PNEUMONIA/.DS_Store"
+  ],
+  "image_modes": {
+    "L": 5573,
+    "RGB": 283
+  },
+  "unparsed_subjects": [],
+  "subject_warning": "Filename-derived identifiers are heuristics, not verified patient identifiers. Bacteria/virus person numbers may use different namespaces.",
+  "cached_data": {
+    "train": {
+      "X_shape": [
+        5216,
+        4096
+      ],
+      "y_shape": [
+        5216
+      ],
+      "X_dtype": "float64",
+      "y_dtype": "int32",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0,
+      "class_counts": {
+        "0": 1341,
+        "1": 3875
+      },
+      "matching_rows_including_labels": 5216,
+      "same_multiset_as_raw_preprocessing": true
+    },
+    "val": {
+      "X_shape": [
+        16,
+        4096
+      ],
+      "y_shape": [
+        16
+      ],
+      "X_dtype": "float64",
+      "y_dtype": "int32",
+      "finite": true,
+      "min": 0.0,
+      "max": 0.9333333333333333,
+      "class_counts": {
+        "0": 8,
+        "1": 8
+      },
+      "matching_rows_including_labels": 16,
+      "same_multiset_as_raw_preprocessing": true
+    },
+    "test": {
+      "X_shape": [
+        624,
+        4096
+      ],
+      "y_shape": [
+        624
+      ],
+      "X_dtype": "float64",
+      "y_dtype": "int32",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0,
+      "class_counts": {
+        "0": 234,
+        "1": 390
+      },
+      "matching_rows_including_labels": 624,
+      "same_multiset_as_raw_preprocessing": true
+    }
+  },
+  "manifest_sha256": "32b43ddc7ce16a075f3dbdd7326bf58c9de837fbfc6e7134aaf46b6be3db3de0",
+  "duplicates": {
+    "sha256": {
+      "groups": 30,
+      "extra_copies": 32,
+      "cross_split_groups": 0
+    },
+    "gray_sha256": {
+      "groups": 30,
+      "extra_copies": 32,
+      "cross_split_groups": 0
+    },
+    "vector_sha256": {
+      "groups": 30,
+      "extra_copies": 32,
+      "cross_split_groups": 0
+    },
+    "subject_heuristic": {
+      "groups": 726,
+      "extra_copies": 1759,
+      "cross_split_groups": 0
+    },
+    "subject_numeric": {
+      "groups": 1185,
+      "extra_copies": 2738,
+      "cross_split_groups": 170
+    }
+  },
+  "duplicate_copies_by_split": {
+    "train": 26,
+    "val": 0,
+    "test": 6
+  },
+  "conflicting_labels_for_exact_duplicates": 0
+}

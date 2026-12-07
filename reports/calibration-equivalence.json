@@ -1,0 +1,39 @@
+{
+  "comparison": "Completed full-dataset CV with calibration enabled vs disabled, same seed and folds",
+  "precision": "Four decimals available in the reference notebook outputs",
+  "models": {
+    "kNN": {
+      "reference_image_cv_folds": [
+        0.9726,
+        0.9686,
+        0.9709,
+        0.9587,
+        0.9667
+      ],
+      "reference_grouped_cv_mean": 0.9668,
+      "all_displayed_scores_match": true
+    },
+    "SVM": {
+      "reference_image_cv_folds": [
+        0.9942,
+        0.9947,
+        0.9921,
+        0.9954,
+        0.9949
+      ],
+      "reference_grouped_cv_mean": 0.9946,
+      "all_displayed_scores_match": true
+    },
+    "Random Forest": {
+      "reference_image_cv_folds": [
+        0.9855,
+        0.9913,
+        0.9804,
+        0.9902,
+        0.9858
+      ],
+      "reference_grouped_cv_mean": 0.9855,
+      "all_displayed_scores_match": true
+    }
+  }
+}

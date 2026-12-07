@@ -1,0 +1,12 @@
+{
+  "source": "https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia",
+  "version": 2,
+  "reference_unique_jpegs": 5856,
+  "local_jpegs": 5856,
+  "matching_path_and_size": 5856,
+  "missing_locally": [],
+  "extra_locally": [],
+  "size_mismatches": [],
+  "conflicting_remote_sizes": [],
+  "binary_identity_verified": false
+}
